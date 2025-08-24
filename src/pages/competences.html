@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AddRedeem - Dashboard</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    
+  </head>
+
+  <body>
+    <header class="topbar">
+      <div class="container topbar-content">
+        <a href="/dashboard" class="logo">
+          <img
+            src="../assets/images/icons/logo.png"
+            alt="AddRedeem Logo"
+            class="logo-img"
+          />
+          <span class="logo-text">AddRedeem</span>
+        </a>
+
+        <div class="topbar-right">
+          <div class="user-points">Puntos: <span id="points">0</span></div>
+          <div class="profile-pic">
+            <img src="../assets/images/images/avatar.png" alt="Perfil" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container layout">
+        <aside class="sidebar">
+          <nav>
+            <ul>
+              <li>
+                <a href="dashboard.html">
+                  <svg
+                    class="aside-svg dashboard"
+                    fill="#000000"
+                    viewBox="0 0 24 24"
+                    id="dashboard-alt"
+                    data-name="Flat Color"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="icon flat-color"
+                    transform="matrix(-1, 0, 0, 1, 0, 0)"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        id="primary"
+                        d="M2,8V4A2,2,0,0,1,4,2H20a2,2,0,0,1,2,2V8Zm14,2V22h4a2,2,0,0,0,2-2V10Z"
+                        style="fill: #000000"
+                      ></path>
+                      <path
+                        id="secondary"
+                        d="M14,10H2V20a2,2,0,0,0,2,2H14Z"
+                        style="fill: #2ca9bc"
+                      ></path>
+                    </g>
+                  </svg>
+                  Dashboard
+                </a>
+              </li>
+              <li>
+                <a href="redeem.html">
+                  <svg
+                    class="aside-svg redeem"
+                    version="1.1"
+                    id="_x32_"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    viewBox="0 0 512 512"
+                    xml:space="preserve"
+                    fill="#000000"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke="#CCCCCC"
+                      stroke-width="5.12"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <style type="text/css">
+                        .st0 {
+                          fill: #000000;
+                        }
+                      </style>
+                      <g>
+                        <path
+                          class="st0"
+                          d="M225.557,316.597c20.281,0,83.625,0,83.625,0c16.797,0,30.406-13.609,30.406-30.406 s-13.609-30.406-30.406-30.406c-15.203,0-45.609,0-121.625,0c-76.031,0-100.094,31.672-126.703,58.281l-48.281,42.172 c-3.125,2.719-4.938,6.672-4.938,10.813v140.157c0,1.875,1.094,3.578,2.797,4.359c1.703,0.766,3.703,0.5,5.125-0.719l93.313-80 c3.297-2.797,7.672-3.984,11.922-3.219l145.406,26.438c10.141,1.844,20.594-0.484,29.016-6.438 c0,0,185.609-129.047,199.297-140.454l0,0c13.063-11.984,12.906-29.375,0.922-42.438c-12-13.094-34.375-10.313-49.297,0.734 c-13.672,11.406-107.078,72.797-107.078,72.797h-113.5l-0.359,0.156c-5.984-0.188-10.656-5.203-10.469-11.172 c0.219-5.984,5.219-10.672,11.188-10.469L225.557,316.597z"
+                        ></path>
+                        <path
+                          class="st0"
+                          d="M362.697,0.003c-27.656,0-51.813,14.781-65.172,36.844c42.719,15.672,73.344,56.641,73.344,104.719 c0,3.547-0.203,7.047-0.531,10.516c38.516-3.844,68.594-36.328,68.594-75.859C438.932,34.128,404.807,0.003,362.697,0.003z"
+                        ></path>
+                        <path
+                          class="st0"
+                          d="M261.979,121.222h-12.016v24.203h12.016c7.609,0,13.797-5.438,13.797-12.109 C275.775,126.66,269.588,121.222,261.979,121.222z"
+                        ></path>
+                        <path
+                          class="st0"
+                          d="M259.244,54.441c-48.109,0-87.125,39.016-87.125,87.125c0,48.125,39.016,87.125,87.125,87.125 s87.125-39,87.125-87.125C346.369,93.457,307.354,54.441,259.244,54.441z M261.979,158.863h-12.016v17.609 c0,3.391-2.75,6.125-6.125,6.125h-3.078c-3.391,0-6.125-2.734-6.125-6.125V113.91c0-3.375,2.734-6.125,6.125-6.125h21.219 c16.078,0,29.141,11.453,29.141,25.531C291.119,147.41,278.057,158.863,261.979,158.863z"
+                        ></path>
+                      </g>
+                    </g>
+                  </svg>
+                  Canjear
+                </a>
+              </li>
+              <li>
+                <a href="competences.html">
+                  <svg
+                    class="aside-svg history"
+                    fill="#000000"
+                    viewBox="0 0 24 24"
+                    id="clipboard-2"
+                    data-name="Flat Line"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="icon flat-line"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        id="secondary"
+                        d="M18,3H15V6a1,1,0,0,1-1,1H10A1,1,0,0,1,9,6V3H6A1,1,0,0,0,5,4V20a1,1,0,0,0,1,1H18a1,1,0,0,0,1-1V4A1,1,0,0,0,18,3Z"
+                        style="fill: #2ca9bc; stroke-width: 2"
+                      ></path>
+                      <path
+                        id="primary"
+                        d="M18,21H6a1,1,0,0,1-1-1V4A1,1,0,0,1,6,3H18a1,1,0,0,1,1,1V20A1,1,0,0,1,18,21ZM9,6a1,1,0,0,0,1,1h4a1,1,0,0,0,1-1V3H9ZM9,17h6M9,13h6"
+                        style="
+                          fill: none;
+                          stroke: #000000;
+                          stroke-linecap: round;
+                          stroke-linejoin: round;
+                          stroke-width: 2;
+                        "
+                      ></path>
+                    </g>
+                  </svg>
+                  Competencias</a
+                >
+              </li>
+              <li>
+                <a href="profile.html">
+                  <svg
+                    class="aside-svg profile"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        d="M14.5 8.5C14.5 9.88071 13.3807 11 12 11C10.6193 11 9.5 9.88071 9.5 8.5C9.5 7.11929 10.6193 6 12 6C13.3807 6 14.5 7.11929 14.5 8.5Z"
+                        fill="#000000"
+                      ></path>
+                      <path
+                        d="M15.5812 16H8.50626C8.09309 16 7.87415 15.5411 8.15916 15.242C9.00598 14.3533 10.5593 13 12.1667 13C13.7899 13 15.2046 14.3801 15.947 15.2681C16.2011 15.5721 15.9774 16 15.5812 16Z"
+                        fill="#000000"
+                        stroke="#000000"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      ></path>
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="10"
+                        stroke="#000000"
+                        stroke-width="2.5"
+                      ></circle>
+                    </g>
+                  </svg>
+                  Perfil</a
+                >
+              </li>
+              <li>
+                <a href="#">
+                  <svg
+                    class="aside-svg logout"
+                    viewBox="0 0 24.00 24.00"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    stroke="#000000"
+                    stroke-width="0.576"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        d="M2 6a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v2a1 1 0 1 1-2 0V6H4v12h9v-2a1 1 0 1 1 2 0v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6zm15.293 2.293a1 1 0 0 1 1.414 0l3 3a1 1 0 0 1 0 1.414l-3 3a1 1 0 0 1-1.414-1.414L18.586 13H9a1 1 0 1 1 0-2h9.586l-1.293-1.293a1 1 0 0 1 0-1.414z"
+                        fill="#0D0D0D"
+                      ></path>
+                    </g>
+                  </svg>
+                  Salir</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <div class="stats">
+            <div class="card">
+              <h4>Anuncios vistos</h4>
+              <p>0</p>
+            </div>
+            <div class="card">
+              <h4>Canjes realizados</h4>
+              <p>0</p>
+            </div>
+          </div>
+        </aside>
+
+       <section class="main-content">
+  <div class="competitions-main">
+    <div class="headline">
+      <h2>Top mundial de anuncios vistos</h2>
+      <div class="controls">
+        <div class="segmented" role="tablist" aria-label="Periodo">
+          <button class="active" data-period="today">Hoy</button>
+          <button data-period="week">Semana</button>
+          <button data-period="month">Mes</button>
+          <button data-period="all">Histórico</button>
+        </div>
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 21L16.65 16.65M19 11C19 15.4183 
+              15.4183 19 11 19C6.58172 19 3 15.4183 
+              3 11C3 6.58172 6.58172 3 11 3C15.4183 
+              3 19 6.58172 19 11Z"
+              stroke="#023047" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round"/>
+          </svg>
+          <input id="search" type="text" placeholder="Buscar usuario..." />
+        </div>
+      </div>
+    </div>
+
+    <section class="tabs">
+      <div class="tablist" role="tablist" aria-label="Secciones de competencias">
+        <button id="tab-ranking" role="tab" aria-controls="panel-ranking" aria-selected="true">Ranking</button>
+        <button id="tab-retos" role="tab" aria-controls="panel-retos" aria-selected="false">Retos</button>
+      </div>
+
+      <div id="panel-ranking" class="tabpanel" role="tabpanel" aria-labelledby="tab-ranking">
+        <div class="board-shell">
+          <div class="board-stats">
+            <div class="stat"><div class="label"># Jugadores compitiendo</div><div id="kpi-players" class="kpi">—</div></div>
+            <div class="stat"><div class="label">Promedio vistos (hoy)</div><div id="kpi-avg" class="kpi">—</div></div>
+            <div class="stat"><div class="label">Máximo vistos (hoy)</div><div id="kpi-max" class="kpi">—</div></div>
+            <div class="stat"><div class="label">Tu posición</div><div id="kpi-me" class="kpi">—</div></div>
+          </div>
+          <div class="board-scroll">
+            <table class="leaderboard" aria-label="Top 100 mundial">
+              <thead>
+                <tr>
+                  <th class="pos">#</th>
+                  <th class="flag">🌍</th>
+                  <th>Usuario</th>
+                  <th>Vistos (hoy)</th>
+                  <th>Vistos (total)</th>
+                  <th>Racha</th>
+                  <th>Último anuncio</th>
+                </tr>
+              </thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-retos" class="tabpanel" role="tabpanel" aria-labelledby="tab-retos" hidden>
+        <div class="challenges" id="challenges"></div>
+      </div>
+    </section>
+  </div>
+</section>
+
+                </div>
+
+                      <section
+        class="daily-progress"
+        id="daily-progress"
+        aria-label="Progreso diario"
+      >
+        <div class="dp-head">
+          <span class="dp-title">Progreso</span>
+          <span class="dp-label" id="dp-label">Hoy llevas 0/50</span>
+        </div>
+
+        <div
+          class="dp-rail"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="50"
+          aria-valuenow="0"
+        >
+          <div class="dp-fill">
+            <span class="dp-dot" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="dp-foot">
+          <span class="dp-tip" id="dp-tip">Haz tus 50 💪</span>
+        </div>
+      </section>
+              </main>
+
+              <footer class="mobile-nav">
+                <nav>
+                  <ul>
+          <li>
+            <a href="dashboard.html">
+              <svg
+                class="aside-svg dashboard"
+                fill="#000000"
+                viewBox="0 0 24 24"
+                id="dashboard-alt"
+                data-name="Flat Color"
+                xmlns="http://www.w3.org/2000/svg"
+                class="icon flat-color"
+                transform="matrix(-1, 0, 0, 1, 0, 0)"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    id="primary"
+                    d="M2,8V4A2,2,0,0,1,4,2H20a2,2,0,0,1,2,2V8Zm14,2V22h4a2,2,0,0,0,2-2V10Z"
+                    style="fill: #000000"
+                  ></path>
+                  <path
+                    id="secondary"
+                    d="M14,10H2V20a2,2,0,0,0,2,2H14Z"
+                    style="fill: #2ca9bc"
+                  ></path>
+                </g>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="redeem.html">
+              <svg
+                class="aside-svg redeem"
+                version="1.1"
+                id="_x32_"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 512 512"
+                xml:space="preserve"
+                fill="#000000"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke="#CCCCCC"
+                  stroke-width="5.12"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <style type="text/css">
+                    .st0 {
+                      fill: #000000;
+                    }
+                  </style>
+                  <g>
+                    <path
+                      class="st0"
+                      d="M225.557,316.597c20.281,0,83.625,0,83.625,0c16.797,0,30.406-13.609,30.406-30.406 s-13.609-30.406-30.406-30.406c-15.203,0-45.609,0-121.625,0c-76.031,0-100.094,31.672-126.703,58.281l-48.281,42.172 c-3.125,2.719-4.938,6.672-4.938,10.813v140.157c0,1.875,1.094,3.578,2.797,4.359c1.703,0.766,3.703,0.5,5.125-0.719l93.313-80 c3.297-2.797,7.672-3.984,11.922-3.219l145.406,26.438c10.141,1.844,20.594-0.484,29.016-6.438 c0,0,185.609-129.047,199.297-140.454l0,0c13.063-11.984,12.906-29.375,0.922-42.438c-12-13.094-34.375-10.313-49.297,0.734 c-13.672,11.406-107.078,72.797-107.078,72.797h-113.5l-0.359,0.156c-5.984-0.188-10.656-5.203-10.469-11.172 c0.219-5.984,5.219-10.672,11.188-10.469L225.557,316.597z"
+                    ></path>
+                    <path
+                      class="st0"
+                      d="M362.697,0.003c-27.656,0-51.813,14.781-65.172,36.844c42.719,15.672,73.344,56.641,73.344,104.719 c0,3.547-0.203,7.047-0.531,10.516c38.516-3.844,68.594-36.328,68.594-75.859C438.932,34.128,404.807,0.003,362.697,0.003z"
+                    ></path>
+                    <path
+                      class="st0"
+                      d="M261.979,121.222h-12.016v24.203h12.016c7.609,0,13.797-5.438,13.797-12.109 C275.775,126.66,269.588,121.222,261.979,121.222z"
+                    ></path>
+                    <path
+                      class="st0"
+                      d="M259.244,54.441c-48.109,0-87.125,39.016-87.125,87.125c0,48.125,39.016,87.125,87.125,87.125 s87.125-39,87.125-87.125C346.369,93.457,307.354,54.441,259.244,54.441z M261.979,158.863h-12.016v17.609 c0,3.391-2.75,6.125-6.125,6.125h-3.078c-3.391,0-6.125-2.734-6.125-6.125V113.91c0-3.375,2.734-6.125,6.125-6.125h21.219 c16.078,0,29.141,11.453,29.141,25.531C291.119,147.41,278.057,158.863,261.979,158.863z"
+                    ></path>
+                  </g>
+                </g>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="competences.html">
+              <svg
+                class="aside-svg history"
+                fill="#000000"
+                viewBox="0 0 24 24"
+                id="clipboard-2"
+                data-name="Flat Line"
+                xmlns="http://www.w3.org/2000/svg"
+                class="icon flat-line"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    id="secondary"
+                    d="M18,3H15V6a1,1,0,0,1-1,1H10A1,1,0,0,1,9,6V3H6A1,1,0,0,0,5,4V20a1,1,0,0,0,1,1H18a1,1,0,0,0,1-1V4A1,1,0,0,0,18,3Z"
+                    style="fill: #2ca9bc; stroke-width: 2"
+                  ></path>
+                  <path
+                    id="primary"
+                    d="M18,21H6a1,1,0,0,1-1-1V4A1,1,0,0,1,6,3H18a1,1,0,0,1,1,1V20A1,1,0,0,1,18,21ZM9,6a1,1,0,0,0,1,1h4a1,1,0,0,0,1-1V3H9ZM9,17h6M9,13h6"
+                    style="
+                      fill: none;
+                      stroke: #000000;
+                      stroke-linecap: round;
+                      stroke-linejoin: round;
+                      stroke-width: 2;
+                    "
+                  ></path>
+                </g>
+              </svg></a
+            >
+          </li>
+          <li>
+            <a href="profile.html">
+              <svg
+                class="aside-svg profile"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    d="M14.5 8.5C14.5 9.88071 13.3807 11 12 11C10.6193 11 9.5 9.88071 9.5 8.5C9.5 7.11929 10.6193 6 12 6C13.3807 6 14.5 7.11929 14.5 8.5Z"
+                    fill="#000000"
+                  ></path>
+                  <path
+                    d="M15.5812 16H8.50626C8.09309 16 7.87415 15.5411 8.15916 15.242C9.00598 14.3533 10.5593 13 12.1667 13C13.7899 13 15.2046 14.3801 15.947 15.2681C16.2011 15.5721 15.9774 16 15.5812 16Z"
+                    fill="#000000"
+                    stroke="#000000"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    stroke="#000000"
+                    stroke-width="2.5"
+                  ></circle>
+                </g>
+              </svg></a
+            >
+          </li>
+          <li>
+            <a href="#">
+              <svg
+                class="aside-svg logout"
+                viewBox="0 0 24.00 24.00"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                stroke="#000000"
+                stroke-width="0.576"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    d="M2 6a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v2a1 1 0 1 1-2 0V6H4v12h9v-2a1 1 0 1 1 2 0v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6zm15.293 2.293a1 1 0 0 1 1.414 0l3 3a1 1 0 0 1 0 1.414l-3 3a1 1 0 0 1-1.414-1.414L18.586 13H9a1 1 0 1 1 0-2h9.586l-1.293-1.293a1 1 0 0 1 0-1.414z"
+                    fill="#0D0D0D"
+                  ></path>
+                </g>
+              </svg></a
+            >
+          </li>
+                  </ul>
+                </nav>
+              </footer>
+
+              <footer class="footer">
+                <p>&copy; 2025 AddRedeem. Todos los derechos reservados.</p>
+              </footer>
+            </body>
+          </html>
+        </section>
+      </div>
+    </main>
+
+    <script src="../js/competences.js" defer></script>
+    <script>
+      function setDailyProgress(vistos, meta = 50) {
+        const card = document.getElementById("daily-progress");
+        const rail = card.querySelector(".dp-rail");
+        const fill = card.querySelector(".dp-fill");
+        const label = document.getElementById("dp-label");
+        const tip = document.getElementById("dp-tip");
+
+        const safeVistos = Math.max(0, Math.min(vistos, meta));
+        const pct = (safeVistos / meta) * 100;
+
+        fill.style.setProperty("--pct", pct + "%");
+        rail.setAttribute("aria-valuenow", safeVistos);
+        rail.setAttribute("aria-valuemax", meta);
+        label.textContent = `Hoy llevas ${safeVistos}/${meta}`;
+
+        const restante = meta - safeVistos;
+        tip.textContent =
+          restante > 0 ? `Te faltan ${restante}` : "¡Meta completa! 🎉";
+
+        card.classList.toggle("complete", pct >= 100);
+      }
+
+      // Ejemplo inicial
+      setDailyProgress(19, 50);
+      // Al ver un anuncio: setDailyProgress(actual+1, 50);
+    </script> 
+  </body>
+</html>

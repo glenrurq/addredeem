@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AddRedeem — Gana puntos viendo anuncios</title>
+    <link rel="stylesheet" href="../src/styles/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    
+  </head>
+  <body class="landing">
+    <header class="topbar">
+      <div class="wrap">
+        <a href="/" class="brand">
+          <img src="../src/assets/images/icons/logo.png" alt="AddRedeem" />
+          <span>AddRedeem</span>
+        </a>
+        <nav class="nav">
+          <a href="#features">Características</a>
+          <a href="#how">Cómo funciona</a>
+          <a href="#rewards">Recompensas</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="actions">
+          <a class="btn ghost" href="./pages/login.html">Entrar</a>
+          <a class="btn primary" href="./pages/dashboard.html">Empezar</a>
+          <button class="burger" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home" aria-label="Portada">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <p class="pill">RECOMPENSAS EN MINUTOS</p>
+          <h1>
+            Convierte tu tiempo en <span>puntos</span> y canjéalos por
+            <span>tarjetas</span>.
+          </h1>
+          <p class="lead">
+            Mira hasta 70 anuncios diarios. Canjea a final de
+            mes de forma segura.
+          </p>
+          <div class="cta-row">
+            <a class="btn glass big" href="../src/pages/dashboard.html"
+              >Empieza gratis</a
+            >
+            <a class="btn outline big" href="#features">Ver cómo funciona</a>
+          </div>
+          <div class="hero-kpis">
+            <div class="kpi"><strong>70</strong><span>/día</span></div>
+            <div class="kpi"><strong>400</strong><span>pts = 1 €</span></div>
+            <div class="kpi">
+              <strong>Top 100</strong><span>competencias</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="section features" id="features">
+        <div class="wrap">
+          <h2>Diseñado para motivarte</h2>
+          <div class="grid">
+            <article class="card">
+              <div class="icon">🎮</div>
+              <h3>Elige categoría</h3>
+              <p>
+                Gaming, Hogar, Trabajo o Negocios. Fullscreen y sin
+                distracciones.
+              </p>
+            </article>
+            <article class="card">
+              <div class="icon">💎</div>
+              <h3>Puntos claros</h3>
+              <p>Progreso visible y metas diarias. 1.000 pts = 1 €.</p>
+            </article>
+            <article class="card">
+              <div class="icon">🏆</div>
+              <h3>Competencias</h3>
+              <p>
+                Top‑100 global, retos diarios y rachas para acelerar tus canjes.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW -->
+      <section class="section how" id="how">
+        <div class="wrap how-wrap">
+          <div class="steps">
+            <h2>Cómo funciona</h2>
+            <ol>
+              <li><span>1</span> Entra y elige una categoría de anuncios.</li>
+              <li>
+                <span>2</span> Mira anuncios y acumula puntos automáticamente.
+              </li>
+              <li><span>3</span> Completa tus 50 diarios y reclama retos.</li>
+              <li>
+                <span>4</span> Canjea por tarjetas digitales al final de mes.
+              </li>
+            </ol>
+            <a class="btn primary" href="../src/pages/dashboard.html"
+              >Probar ahora</a
+            >
+          </div>
+          <div class="glass-shot"></div>
+        </div>
+      </section>
+
+      <!-- REWARDS STRIP -->
+      <section
+        class="section rewards"
+        id="rewards"
+        aria-label="Canjes disponibles"
+      >
+        <div class="wrap">
+          <h2>Canjes disponibles</h2>
+
+          <div class="carousel-3d" id="carousel3d">
+            <div class="carousel-item">
+              <img src="../src/assets/images/rewards/amazon.png" alt="Amazon" />
+              <h3>Amazon</h3>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="../src/assets/images/rewards/googlePlay.png"
+                alt="Google Play"
+              />
+              <h3>Google Play</h3>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="../src/assets/images/rewards/netflix.png"
+                alt="Netflix"
+              />
+              <h3>Netflix</h3>
+            </div>
+            <div class="carousel-item">
+              <img src="../src/assets/images/rewards/roblox.png" alt="Roblox" />
+              <h3>Roblox</h3>
+            </div>
+            <div class="carousel-item">
+              <img src="../src/assets/images/rewards/steam.png" alt="Steam" />
+              <h3>Steam</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ breve -->
+      <section class="section faq" id="faq">
+        <div class="wrap">
+          <h2>Preguntas rápidas</h2>
+          <div class="faq-grid">
+            <details>
+              <summary>¿Cuándo puedo canjear?</summary>
+              <p>Al final de cada mes, con mínimo de 7.000 pts (7 €).</p>
+            </details>
+            <details>
+              <summary>¿Cómo se paga?</summary>
+              <p>Pagos manuales vía PayPal Business (luego automatizados).</p>
+            </details>
+            <details>
+              <summary>¿Cómo evitáis fraudes?</summary>
+              <p>CAPTCHAs, límites diarios y validación de solicitudes.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-wrap">
+        <p>© 2025 AddRedeem</p>
+        <nav>
+          <a href="#faq">FAQ</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        const track = document.getElementById("rewardsTrack");
+        const dotsC = document.getElementById("rewardDots");
+        const prev = document.querySelector(".rewards-carousel .prev");
+        const next = document.querySelector(".rewards-carousel .next");
+        const cards = Array.from(track.children);
+        const slideW = () => cards[0].getBoundingClientRect().width + 14; // ancho + gap
+
+        // Crear dots
+        cards.forEach((_, i) => {
+          const b = document.createElement("button");
+          b.setAttribute("aria-label", "Ir a tarjeta " + (i + 1));
+          if (i === 0) b.setAttribute("aria-current", "true");
+          b.addEventListener("click", () =>
+            track.scrollTo({ left: i * slideW(), behavior: "smooth" })
+          );
+          dotsC.appendChild(b);
+        });
+
+        const updateDots = () => {
+          const i = Math.round(track.scrollLeft / slideW());
+          dotsC.querySelectorAll("button").forEach((d, idx) => {
+            d.toggleAttribute("aria-current", idx === i);
+          });
+        };
+
+        prev.addEventListener("click", () =>
+          track.scrollBy({ left: -slideW(), behavior: "smooth" })
+        );
+        next.addEventListener("click", () =>
+          track.scrollBy({ left: slideW(), behavior: "smooth" })
+        );
+        track.addEventListener(
+          "scroll",
+          () => {
+            window.requestAnimationFrame(updateDots);
+          },
+          { passive: true }
+        );
+
+        // Auto‑play suave (pausa en hover / reduce-motion)
+        const prefersReduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+        let timer = null,
+          hover = false;
+        const autoplay = () => {
+          if (prefersReduced) return;
+          clearInterval(timer);
+          timer = setInterval(() => {
+            if (!hover) next.click();
+          }, 3500);
+        };
+        track.parentElement.addEventListener("mouseenter", () => {
+          hover = true;
+        });
+        track.parentElement.addEventListener("mouseleave", () => {
+          hover = false;
+        });
+        autoplay();
+
+        // Glass fuerte al inicio, más suave al hacer scroll
+        const topbar = document.querySelector(".topbar");
+        const hero = document.querySelector(".hero");
+        if (topbar && hero) {
+          const io = new IntersectionObserver(
+            ([e]) => {
+              topbar.classList.toggle("scrolled", !e.isIntersecting);
+            },
+            { threshold: 0.9 }
+          );
+          io.observe(hero);
+        }
+
+        // Recalcular al redimensionar
+        window.addEventListener("resize", () => setTimeout(updateDots, 150));
+      })();
+
+      // Mobile menu script
+      const burger = document.querySelector('.burger');
+      const mobileMenu = document.createElement('nav');
+      mobileMenu.className = 'mobile-menu';
+
+      // Clone desktop nav items
+      const navItems = document.querySelector('.nav').innerHTML;
+      mobileMenu.innerHTML = navItems;
+      document.body.appendChild(mobileMenu);
+
+      burger.addEventListener('click', () => {
+        const isExpanded = burger.getAttribute('aria-expanded') === 'true';
+        burger.setAttribute('aria-expanded', !isExpanded);
+        mobileMenu.classList.toggle('active');
+      });
+
+      // Close menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!burger.contains(e.target) && !mobileMenu.contains(e.target)) {
+          burger.setAttribute('aria-expanded', 'false');
+          mobileMenu.classList.remove('active');
+        }
+      });
+    </script>
+  </body>
+</html>
