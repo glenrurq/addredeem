@@ -1,0 +1,74 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String           @id @default(cuid())
+  email         String           @unique
+  username      String?
+  role          Role             @default(USER)
+  points        Int              @default(0)
+  createdAt     DateTime         @default(now())
+  updatedAt     DateTime         @updatedAt
+  earnings      EarningEvent[]
+  redeemRequests RedeemRequest[]
+}
+
+model EarningEvent {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  source    String   // p.ej. "video:primis:gaming"
+  amount    Int      // puntos sumados
+  meta      Json?
+  createdAt DateTime @default(now())
+}
+
+model RedeemRequest {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+  rewardId    String   // p.ej. "amazon-10"
+  pointsCost  Int
+  status      RedeemStatus @default(PENDING)
+  reviewedAt  DateTime?
+  createdAt   DateTime @default(now())
+}
+
+model GiftCardCode {
+  id        String   @id @default(cuid())
+  provider  String   // "amazon", "googleplay", etc.
+  value     Int      // en pts o en céntimos, como prefieras
+  code      String   @unique
+  assignedTo String?
+  assignedAt DateTime?
+  consumed   Boolean  @default(false)
+  createdAt DateTime  @default(now())
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actorId   String?
+  action    String
+  entity    String?
+  entityId  String?
+  data      Json?
+  createdAt DateTime @default(now())
+}
+
+enum Role {
+  ADMIN
+  USER
+}
+
+enum RedeemStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  SENT
+}
